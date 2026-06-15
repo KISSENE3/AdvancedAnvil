@@ -1,0 +1,9 @@
+{
+  "block.advancedanvil.advanced_anvil": "Advanced Anvil",
+  "container.advancedanvil.advanced_anvil": "Advanced Anvil",
+  "itemGroup.advancedanvil.tab": "Advanced Anvil",
+  "tooltip.advancedanvil.anvil_weight": "Anvil weight: %s",
+  "tooltip.advancedanvil.anvil_weight.weight": "%s levels",
+  "container.repair.search_item": "Custom name"
+
+}

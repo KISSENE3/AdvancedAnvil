@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "advancedanvil:block/advanced_anvil",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "advancedanvil:block/advanced_anvil"
+    },
+    "facing=south": {
+      "model": "advancedanvil:block/advanced_anvil",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "advancedanvil:block/advanced_anvil",
+      "y": 270
+    }
+  }
+}

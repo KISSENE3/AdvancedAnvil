@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/anvil",
+  "textures": {
+    "body": "advancedanvil:block/advanced_anvil_body",
+    "top": "advancedanvil:block/advanced_anvil_top"
+  }
+}
