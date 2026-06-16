@@ -4,6 +4,13 @@
   "itemGroup.advancedanvil.tab": "Advanced Anvil",
   "tooltip.advancedanvil.anvil_weight": "Anvil weight: %s",
   "tooltip.advancedanvil.anvil_weight.weight": "%s levels",
-  "container.repair.search_item": "Custom name"
+  "container.repair.search_item": "Custom name",
 
+  "tooltip.advancedanvil.advanced_anvil.press_shift": "Press [§eShift§7] for details",
+  "tooltip.advancedanvil.advanced_anvil.details" : "An enhanced anvil with flat experience costs and unlocked enchantment limits.",
+
+  "description.advancedanvil.advanced_anvil.line1": "An upgraded anvil that completely overhauls enchanting:",
+  "description.advancedanvil.advanced_anvil.line2": "• Bypasses vanilla restrictions and allows enchantment levels up to %s.",
+  "description.advancedanvil.advanced_anvil.line3": "• Experience costs are calculated in flat points instead of levels.",
+  "description.advancedanvil.advanced_anvil.line4": "• Clearing the text box completely resets the item's custom name formatting."
 }
