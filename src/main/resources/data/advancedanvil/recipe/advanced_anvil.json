@@ -9,7 +9,7 @@
       "item": "minecraft:netherite_block"
     },
     "O": {
-      "item": "minecraft:obsidian"
+      "tag": "c:obsidian"
     },
     "S": {
       "item": "minecraft:nether_star"

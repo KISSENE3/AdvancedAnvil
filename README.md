@@ -8,7 +8,7 @@ A technical optimization mod for NeoForge that overhauls the vanilla Minecraft A
 * **Unlocked Enchantment Caps:** Allows enchantment merging and leveling all the way up to **Level 255**.
 * **Bypass Restrictions:** Ignores vanilla enchantment conflicts and allows you to apply any enchantment to any item type.
 * **Free Renaming:** Renaming items no longer penalizes your experience bar or inflates future repair costs.
-* **Custom Name Remover:** Has it ever happened to you that you mistakenly renamed an item, and then you had to keep the name in cursive forever also if you give it the same name as the default? That's not an issue anymore since now if you set an empty name, or the default one for the selected language will reset it completely.
+* **Custom Name Remover:** Has it ever happened to you that you mistakenly renamed an item, and then you had to keep the name in cursive forever also if you give it the same name as the default? That's not an issue anymore since now if you set an empty name or the default one for the selected language it will reset completely.
 * **Custom Visuals & Data:** Features an updated Netherite-themed 3D model with emissive textures that emit a subtle light level of 3 in the dark.
 * **Fully Configurable:** The maximum level of enchantments, the enchants conflicts and the item enchantability restrictions can be configured via the advancedanvil-server.toml file.
 
